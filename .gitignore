@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+.env*.local
+
+*.tsbuildinfo
+next-env.d.ts
+
+.DS_Store
+*.log
+npm-debug.log*
+pnpm-debug.log*
+coverage/
+.idea/
+
+# Claude
+.claude/
+.claude
+CLAUDE.md
+config.bat
